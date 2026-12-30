@@ -111,7 +111,31 @@
 
     <section class="start-section" id="start"><div class="wrap start-layout"><div><p class="eyebrow">06 / REPRODUCE</p><h2>从一份模板，<br>继续探索。</h2><p>下载公开 Chatflow，在自己的 Dify 环境配置模型、天气凭证和知识库，再按指南核对节点与冒烟场景。</p><div class="start-actions"><a class="button light" href="https://github.com/iceyaaaz/AI-Travel-Agent/blob/main/docs/SETUP.md" target="_blank" rel="noopener noreferrer">查看复现指南 <span>↗</span></a><a class="start-link" href="https://raw.githubusercontent.com/iceyaaaz/AI-Travel-Agent/main/v3-chatflow.yml" target="_blank" rel="noopener noreferrer">获取 Chatflow YAML ↗</a></div></div><ol class="start-steps"><li><span>01</span><div><h3>导入新应用</h3><p>保留旧版本，先检查导出格式与模型兼容性。</p></div></li><li><span>02</span><div><h3>绑定自己的资源</h3><p>配置模型与 OpenWeather，重新绑定三城知识库。</p></div></li><li><span>03</span><div><h3>预览并核对证据</h3><p>查看真实回答、分支和工具数据，记录成功与失败。</p></div></li></ol></div></section>
   </main>
-  <footer class="wrap footer"><div><a class="footer-brand" href="#">AI Travel Agent</a><p>基于 Dify 的旅行助手学习项目 · iceyaaaz</p></div><div class="footer-links"><a href="https://github.com/iceyaaaz/AI-Travel-Agent" target="_blank" rel="noopener noreferrer">项目仓库 ↗</a><a href="https://github.com/iceyaaaz/AI-Travel-Agent/blob/main/docs/ITERATION_LOG.md" target="_blank" rel="noopener noreferrer">迭代日志 ↗</a><button id="copy-link" type="button">复制页面链接</button></div><p class="footer-note">本页展示项目实现和已有证据，不提供实时旅行问答。资料与截图对应其记录时点。</p></footer>
+  <footer class="wrap footer"><div><a class="footer-brand" href="#">AI Travel Agent</a><p>基于 Dify 的旅行助手学习项目 · iceyaaaz</p></div><div class="footer-links"><a href="https://github.com/iceyaaaz/AI-Travel-Agent" target="_blank" rel="noopener noreferrer">项目仓库 ↗</a><a href="https://github.com/iceyaaaz/AI-Travel-Agent/blob/main/docs/ITERATION_LOG.md" target="_blank" rel="noopener noreferrer">迭代日志 ↗</a><button id="copy-link" type="button">复制页面链接</button></div><p class="footer-note">本页展示项目实现和已有证据，右下角已接入在线体验气泡，可直接试用实时天气、三城知识库与多轮行程规划。资料与截图对应其记录时点。</p></footer>
   <div id="toast" role="status" aria-live="polite"></div>
+    <!-- Dify Cloud 在线体验气泡 -->
+  <script>
+    window.difyChatbotConfig = {
+      token: 'H17aEE2wkcSUiyDc',
+      baseUrl: 'https://udify.app'
+    }
+  </script>
+  <script
+    src="https://udify.app/embed.min.js"
+    id="H17aEE2wkcSUiyDc"
+    defer>
+  </script>
+  <style>
+    #dify-chatbot-bubble-button {
+      background-color: #c56646 !important;
+      box-shadow: 0 8px 24px rgba(197, 102, 70, 0.35) !important;
+    }
+    #dify-chatbot-bubble-window {
+      width: 24rem !important;
+      height: 40rem !important;
+      max-width: calc(100vw - 2rem) !important;
+      max-height: calc(100vh - 6rem) !important;
+    }
+  </style>
 </body>
 </html>
